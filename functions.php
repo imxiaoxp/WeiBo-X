@@ -88,7 +88,7 @@ function themeConfig($form)
     addText($form, 'headerAvatarUrl', 'example@example.com', '卡片头像链接', '输入图片链接或者邮箱地址，如果是邮箱地址，会使用头像源获取。');
 
     // 头部图片
-    addText($form, 'headerImage', '/assets/images/card-bg.jpg', '卡片背景图片链接', '默认：/assets/images/card-bg.jpg');
+    addText($form, 'headerImage', '/assets/images/card-bg.jpg', '卡片背景图片链接', '留空时显示默认猫咪互动视频背景；默认：/assets/images/card-bg.jpg');
 
     // 侧边栏统计
     addCheckbox($form, 'sidebarStat', array(
